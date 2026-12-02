@@ -74,7 +74,5 @@ Stores individual books and quantities within each order[cite: 2].
 
 ## Repository Structure
 readme.md
-sql_project.sql
-├── analysis_queries.sql       # SELECT, WHERE, ORDER BY/LIMIT, GROUP BY, JOINs, subqueries & CTEs
-├── business_analysis.md       # Answers and insights for the 8 business questions
-└── screenshots/               # Query execution and output screenshots
+sql_project.sql      # SELECT, WHERE, ORDER BY/LIMIT, GROUP BY, JOINs, subqueries & CTEs
+
